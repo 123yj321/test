@@ -1,10 +1,9 @@
 package JavaCourse6;
-
 import java.util.*;
-
 public class test {
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
+        int xiugai;
         int n;
         System.out.println("请输入学生人数");
         n=sc.nextInt();
@@ -24,6 +23,7 @@ public class test {
         score[j]=score[j+1];
         score[j+1]=t;
         }}}
+        //lisjj
         System.out.println("成绩降序排列：");
         for(int i=0;i<score.length;i++){
         System.out.print(score[i]+" ");}
